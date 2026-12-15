@@ -34,4 +34,4 @@ def get_employee(emp_id: int):
 
 @app.get("/health")
 def health():
-    return {"status": "healthy"}
+    return {"status": "UP"}
