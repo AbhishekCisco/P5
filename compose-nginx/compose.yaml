@@ -1,0 +1,6 @@
+services:
+  web:
+    image: nginx:alpine
+    container_name: nginx-demo
+    ports:
+      - "8080:80"
