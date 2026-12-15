@@ -1,0 +1,22 @@
+services:
+  db:
+    image: mysql:8.4
+    environment:
+      MYSQL_ROOT_PASSWORD: Root123
+      MYSQL_DATABASE: companydb
+      MYSQL_USER: appuser
+      MYSQL_PASSWORD: App123
+    volumes:
+      - mysql_data:/var/lib/mysql
+  phpmyadmin:
+    image: phpmyadmin:5.2
+    environment:
+      PMA_HOST: db
+      PMA_PORT: "3306"
+    ports:
+      - "8085:80"
+    depends_on:
+      - db
+
+volumes:
+  mysql_data:
