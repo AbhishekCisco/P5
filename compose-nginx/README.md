@@ -47,6 +47,8 @@ docker compose up -d
 
 `-d` means detached mode: Compose starts the service in the background and returns control of the terminal. The first run downloads `nginx:alpine` if needed.
 
+To watch startup logs in the foreground instead, run `docker compose up` without `-d`. Pressing `Ctrl+C` stops the foreground application; start it in the background with `docker compose up -d` when you want to continue using the terminal.
+
 ```mermaid
 flowchart LR
     A[Browser localhost:8080] -->|host port 8080| B[Docker port mapping]

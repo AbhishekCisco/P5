@@ -44,6 +44,13 @@ docker --version
 
 FastAPI's interactive Swagger UI is available at `/docs` after the service starts.
 
+The `requirements.txt` file lists the Python packages installed in the image:
+
+```text
+fastapi
+uvicorn
+```
+
 ## 2. Understand the Dockerfile
 
 ```dockerfile
