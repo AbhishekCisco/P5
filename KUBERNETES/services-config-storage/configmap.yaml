@@ -1,0 +1,9 @@
+apiVersion: v1
+kind: ConfigMap
+metadata:
+  name: app-config
+data:
+  APP_NAME: "Employee Management"
+  APP_ENV: "development"
+  DB_HOST: "mysql-service"
+  DB_NAME: "employee_db"
